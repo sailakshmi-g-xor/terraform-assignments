@@ -1,0 +1,41 @@
+# Terraform provider directories
+**/.terraform/*
+
+# Terraform state files
+*.tfstate
+*.tfstate.*
+state-backup.json
+
+# Terraform plan files
+tfplan
+*.tfplan
+
+# Variable values
+*.tfvars
+*.tfvars.json
+
+# Backup files
+*.bak
+*.backup
+
+# Debug and crash logs
+*.log
+
+# Backend configuration
+backend.hcl
+
+# Credentials and SSH keys
+.env
+.aws/
+.ssh/
+*.pem
+*.key
+credentials
+terraform-key
+terraform-key.pub
+
+# Override files
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
