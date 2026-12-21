@@ -1,0 +1,5 @@
+bucket       = "YOUR_S3_STATE_BUCKET"
+key          = "dev/infrastructure/terraform.tfstate"
+region       = "ap-southeast-1"
+encrypt      = true
+use_lockfile = true
